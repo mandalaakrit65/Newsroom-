@@ -1,0 +1,11 @@
+# humans.txt - Newsroom Premium Magazine (2026)
+
+# TEAM
+  * Technical SEO Specialist / Lead Frontend Architect: Google AI Studio Coding Agent
+  * Senior Web Performance Architect: Google AI Studio Coding Agent
+  * Editorial Board: Newsroom Editorial Bureau
+
+# SITE
+  * Standards: HTML5, CSS3, ES6, Tailwind CSS, Vite, Express
+  * Technology: Responsive Mobile-First Grid, Local Storage, High-Fidelity Client-Server Proxy
+  * Components: Lucide Icons, Custom Piezoelectric Tickers, Native Dark/Light Management

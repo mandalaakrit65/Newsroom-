@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Search Hub — Newsroom Premium Magazine</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Search Newsroom's database of analytical stories, global news feeds, and archived investigative articles.">
+  <meta name="keywords" content="search news, news search engine, archive search, dynamic search hub">
+  <meta name="author" content="Newsroom Editorial Bureau">
+  <meta name="publisher" content="Newsroom Journal Inc.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/news-website/search.html">
+  <meta name="theme-color" content="#115e59">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Global Search Hub — Newsroom Premium Magazine">
+  <meta property="og:description" content="Search Newsroom's database of analytical stories, global news feeds, and archived investigative articles.">
+  <meta property="og:url" content="https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/news-website/search.html">
+  <meta property="og:image" content="https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/android-chrome-512.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Global Search Hub — Newsroom Premium Magazine">
+  <meta name="twitter:description" content="Search Newsroom's database of analytical stories, global news feeds, and archived investigative articles.">
+  <meta name="twitter:image" content="https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/android-chrome-512.png">
+
+  <!-- PWA & Favicon Config -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="/news-website/css/style.css">
+  <link rel="stylesheet" href="/news-website/css/responsive.css">
+  <link rel="stylesheet" href="/news-website/css/animations.css">
+  
+  <!-- Theme Init -->
+  <script src="/news-website/js/theme.js"></script>
+</head>
+<body class="bg-bg-light dark:bg-bg-dark text-neutral-900 dark:text-zinc-50 min-h-screen flex flex-col">
+
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary text-white px-4 py-2 rounded-xl z-[100] font-sans font-bold text-xs select-none shadow-lg">
+    Skip to main content
+  </a>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 glass-header border-b border-neutral-200/50 dark:border-zinc-800/50 py-3 px-2.5 sm:px-6 md:px-8 flex items-center justify-between">
+    <div class="flex items-center space-x-2 sm:space-x-4">
+      <button id="menu-toggle" class="mobile-touch-target p-2 text-neutral-800 dark:text-zinc-200 hover:bg-neutral-100 dark:hover:bg-zinc-800 rounded-full transition" aria-label="Open Menu">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+      <a href="/news-website/index.html" class="flex items-center space-x-2 select-none">
+        <span class="font-serif text-xl sm:text-2xl font-black tracking-tighter text-neutral-900 dark:text-white uppercase logo-text">Newsroom</span>
+        <span class="w-2 h-2 rounded-full bg-primary mb-1"></span>
+      </a>
+    </div>
+
+    <div class="flex items-center space-x-1 sm:space-x-3">
+      <a href="/news-website/bookmarks.html" class="mobile-touch-target p-2 text-neutral-700 dark:text-zinc-300 hover:bg-neutral-100 dark:hover:bg-zinc-800 rounded-full transition relative" aria-label="Bookmarks">
+        <i data-lucide="bookmark" class="w-5 h-5"></i>
+        <span class="bookmark-count-badge absolute -top-1 -right-1 bg-primary text-white text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center hidden">0</span>
+      </a>
+      <button id="theme-toggle-btn" class="mobile-touch-target p-2 text-neutral-700 dark:text-zinc-300 hover:bg-neutral-100 dark:hover:bg-zinc-800 rounded-full transition" aria-label="Theme Toggle">
+        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Side Drawer navigation -->
+  <div id="drawer-overlay" class="fixed inset-0 z-50 drawer-overlay hidden transition-all duration-300"></div>
+  <aside id="side-drawer" class="fixed inset-y-0 left-0 w-80 bg-white dark:bg-zinc-900 shadow-2xl z-[51] side-drawer p-6 flex flex-col justify-between overflow-y-auto">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-neutral-100 dark:border-zinc-800">
+        <div class="flex items-center space-x-2">
+          <span class="font-serif text-xl font-extrabold uppercase tracking-tight text-neutral-900 dark:text-white">Newsroom</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+        </div>
+        <button id="drawer-close" class="p-1.5 rounded-full text-neutral-500 hover:text-neutral-800 dark:hover:text-zinc-200 hover:bg-neutral-100 dark:hover:bg-zinc-800 transition" aria-label="Close menu">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <nav class="mt-8 space-y-2">
+        <a href="/news-website/index.html" class="flex items-center space-x-4 px-4 py-3 rounded-xl text-neutral-600 dark:text-zinc-400 hover:bg-neutral-100 dark:hover:bg-zinc-800/50 hover:text-neutral-900 dark:hover:text-white transition">
+          <i data-lucide="home" class="w-5 h-5"></i>
+          <span>Home</span>
+        </a>
+        <a href="/news-website/categories.html" class="flex items-center space-x-4 px-4 py-3 rounded-xl text-neutral-600 dark:text-zinc-400 hover:bg-neutral-100 dark:hover:bg-zinc-800/50 hover:text-neutral-900 dark:hover:text-white transition">
+          <i data-lucide="grid" class="w-5 h-5"></i>
+          <span>Categories</span>
+        </a>
+        <a href="/news-website/bookmarks.html" class="flex items-center space-x-4 px-4 py-3 rounded-xl text-neutral-600 dark:text-zinc-400 hover:bg-neutral-100 dark:hover:bg-zinc-800/50 hover:text-neutral-900 dark:hover:text-white transition">
+          <i data-lucide="bookmark" class="w-5 h-5"></i>
+          <span>Bookmarks</span>
+          <span class="bookmark-count-badge bg-primary text-white text-[10px] font-bold px-2 py-0.5 rounded-full hidden ml-auto">0</span>
+        </a>
+        <a href="/news-website/search.html" class="flex items-center space-x-4 px-4 py-3 rounded-xl bg-primary/10 text-primary font-medium transition">
+          <i data-lucide="search" class="w-5 h-5"></i>
+          <span>Search Center</span>
+        </a>
+        <div class="h-[1px] bg-neutral-100 dark:bg-zinc-800 my-4"></div>
+        <a href="/news-website/about.html" class="flex items-center space-x-4 px-4 py-3 rounded-xl text-neutral-600 dark:text-zinc-400 hover:bg-neutral-100 dark:hover:bg-zinc-800/50 hover:text-neutral-900 dark:hover:text-white transition">
+          <i data-lucide="info" class="w-5 h-5"></i>
+          <span>About Newsroom</span>
+        </a>
+        <a href="/news-website/contact.html" class="flex items-center space-x-4 px-4 py-3 rounded-xl text-neutral-600 dark:text-zinc-400 hover:bg-neutral-100 dark:hover:bg-zinc-800/50 hover:text-neutral-900 dark:hover:text-white transition">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+          <span>Contact Us</span>
+        </a>
+        <a href="/news-website/privacy.html" class="flex items-center space-x-4 px-4 py-3 rounded-xl text-neutral-600 dark:text-zinc-400 hover:bg-neutral-100 dark:hover:bg-zinc-800/50 hover:text-neutral-900 dark:hover:text-white transition">
+          <i data-lucide="shield" class="w-5 h-5"></i>
+          <span>Privacy Policy</span>
+        </a>
+
+        <!-- Reading Preferences (Font Sizer) -->
+        <div class="h-[1px] bg-neutral-100 dark:bg-zinc-800 my-4"></div>
+        <div class="px-4 py-2">
+          <div class="flex items-center justify-between text-[11px] text-neutral-500 dark:text-zinc-400 mb-2 font-bold uppercase tracking-wider">
+            <span>Reading Text Size</span>
+            <span id="drawer-font-size-label" class="text-primary font-bold">Normal</span>
+          </div>
+          <div class="flex items-center space-x-1 bg-neutral-100 dark:bg-zinc-950 p-1 rounded-xl border border-neutral-200/40 dark:border-zinc-800/60">
+            <button onclick="ThemeManager.setFontSize('sm')" id="font-size-btn-sm" class="flex-1 py-1 text-xs font-semibold rounded-lg transition hover:bg-white dark:hover:bg-zinc-900 border border-transparent">
+              A-
+            </button>
+            <button onclick="ThemeManager.setFontSize('base')" id="font-size-btn-base" class="flex-1 py-1 text-xs font-semibold rounded-lg transition bg-white dark:bg-zinc-900 border border-neutral-200/40 dark:border-zinc-800/60 shadow-sm text-primary">
+              A
+            </button>
+            <button onclick="ThemeManager.setFontSize('lg')" id="font-size-btn-lg" class="flex-1 py-1 text-xs font-semibold rounded-lg transition hover:bg-white dark:hover:bg-zinc-900 border border-transparent">
+              A+
+            </button>
+          </div>
+        </div>
+
+        <!-- Reading Streak Tracker -->
+        <div class="mt-4 px-4 py-3 bg-gradient-to-br from-primary/5 to-primary/10 rounded-2xl border border-primary/10 flex items-center space-x-3 shrink-0">
+          <div class="p-2 bg-primary/20 text-primary rounded-xl shrink-0">
+            <i data-lucide="flame" class="w-5 h-5 fill-primary/30"></i>
+          </div>
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center space-x-1.5">
+              <span id="drawer-streak-count" class="font-sans font-extrabold text-sm text-neutral-950 dark:text-white">1 Day</span>
+              <span class="text-[10px] text-neutral-400 dark:text-zinc-500 font-bold uppercase tracking-wider">Streak</span>
+            </div>
+            <p id="drawer-streak-motivational" class="text-[10px] text-neutral-500 dark:text-zinc-400 leading-tight mt-0.5 truncate">Start reading today!</p>
+          </div>
+        </div>
+
+        <!-- Trending Tags Section -->
+        <div class="mt-5 px-4 pb-2">
+          <span class="block text-[10px] font-bold text-neutral-400 dark:text-zinc-500 uppercase tracking-widest mb-2.5">Trending Hot Topics</span>
+          <div class="flex flex-wrap gap-1.5">
+            <a href="/news-website/search.html?q=AI" class="text-[10px] bg-neutral-100 hover:bg-primary/10 hover:text-primary dark:bg-zinc-800/80 dark:hover:bg-primary/20 dark:hover:text-primary text-neutral-600 dark:text-zinc-300 font-medium px-2.5 py-1 rounded-lg transition">#AI</a>
+            <a href="/news-website/search.html?q=Election" class="text-[10px] bg-neutral-100 hover:bg-primary/10 hover:text-primary dark:bg-zinc-800/80 dark:hover:bg-primary/20 dark:hover:text-primary text-neutral-600 dark:text-zinc-300 font-medium px-2.5 py-1 rounded-lg transition">#Election</a>
+            <a href="/news-website/search.html?q=Climate" class="text-[10px] bg-neutral-100 hover:bg-primary/10 hover:text-primary dark:bg-zinc-800/80 dark:hover:bg-primary/20 dark:hover:text-primary text-neutral-600 dark:text-zinc-300 font-medium px-2.5 py-1 rounded-lg transition">#Climate</a>
+            <a href="/news-website/search.html?q=Space" class="text-[10px] bg-neutral-100 hover:bg-primary/10 hover:text-primary dark:bg-zinc-800/80 dark:hover:bg-primary/20 dark:hover:text-primary text-neutral-600 dark:text-zinc-300 font-medium px-2.5 py-1 rounded-lg transition">#Space</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="border-t border-neutral-100 dark:border-zinc-800 pt-6">
+      <div class="flex items-center justify-between text-xs text-neutral-500 dark:text-zinc-400 mb-3">
+        <span>INTERFACE STYLE</span>
+        <span id="drawer-current-theme-label" class="font-bold uppercase tracking-wider text-primary">Light</span>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <button onclick="ThemeManager.setTheme('light')" class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-neutral-200 dark:border-zinc-800 bg-neutral-50 hover:bg-neutral-100 dark:bg-zinc-900 dark:hover:bg-zinc-800/60 transition">
+          <i data-lucide="sun" class="w-4 h-4 mb-1 text-yellow-500"></i>
+          <span class="text-[10px] font-medium">Light</span>
+        </button>
+        <button onclick="ThemeManager.setTheme('dark')" class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-neutral-200 dark:border-zinc-800 bg-neutral-50 hover:bg-neutral-100 dark:bg-zinc-900 dark:hover:bg-zinc-800/60 transition">
+          <i data-lucide="moon" class="w-4 h-4 mb-1 text-indigo-400"></i>
+          <span class="text-[10px] font-medium">Dark</span>
+        </button>
+        <button onclick="ThemeManager.setTheme('system')" class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-neutral-200 dark:border-zinc-800 bg-neutral-50 hover:bg-neutral-100 dark:bg-zinc-900 dark:hover:bg-zinc-800/60 transition">
+          <i data-lucide="monitor" class="w-4 h-4 mb-1 text-neutral-500"></i>
+          <span class="text-[10px] font-medium">System</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Interactive Search Canvas -->
+  <main id="main-content" class="flex-grow container-widescreen px-4 sm:px-8 py-8 flex flex-col space-y-6">
+    
+    <!-- Title and Search Inputs -->
+    <div class="space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 border-b border-neutral-100 dark:border-zinc-800/80 pb-4">
+        <div>
+          <h2 class="font-serif text-3xl font-black text-neutral-900 dark:text-white flex items-center space-x-2">
+            <span>Global Search Hub</span>
+            <span class="w-2 h-2 rounded-full bg-primary"></span>
+          </h2>
+          <p class="font-sans text-xs text-neutral-500 dark:text-zinc-400 mt-1">Refine and query across millions of articles with live keywords.</p>
+        </div>
+      </div>
+      
+      <!-- Primary Search input bar -->
+      <div class="relative bg-white dark:bg-zinc-900 border border-neutral-200 dark:border-zinc-800 rounded-3xl p-2 shadow-sm flex items-center space-x-3">
+        <div class="pl-4 text-neutral-400">
+          <i data-lucide="search" class="w-5 h-5"></i>
+        </div>
+        <input type="text" id="search-input" placeholder="Type key phrases (e.g. quantum coherence, global summit, green stocks)..." class="flex-grow bg-transparent border-none text-neutral-800 dark:text-zinc-100 placeholder-neutral-400 py-3 text-sm focus:outline-none focus:ring-0">
+        <button id="search-clear-btn" class="p-2 text-neutral-400 hover:text-neutral-600 dark:hover:text-zinc-200 hidden" aria-label="Clear Search Input">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <button id="search-submit-btn" class="bg-primary hover:bg-primary-dark text-neutral-900 font-bold text-xs uppercase tracking-wider py-3.5 px-6 rounded-2xl transition btn-ripple select-none shrink-0">Search</button>
+      </div>
+    </div>
+
+    <!-- Collapsible Advanced Filters Section -->
+    <div class="bg-white dark:bg-zinc-900 border border-neutral-100 dark:border-zinc-800/80 rounded-3xl p-5 shadow-sm space-y-4 select-none">
+      <div class="flex items-center justify-between pb-3 border-b border-neutral-50 dark:border-zinc-800/40">
+        <span class="font-sans font-bold text-xs uppercase tracking-wider text-neutral-400 dark:text-zinc-500">Advanced Filter Parameters</span>
+        <button id="reset-filters-btn" class="text-[10px] text-primary font-bold uppercase hover:underline">Reset Filters</button>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        
+        <!-- Country selection -->
+        <div class="space-y-1">
+          <label for="filter-country" class="font-sans text-[10px] font-bold text-neutral-400 dark:text-zinc-500 uppercase">Country</label>
+          <select id="filter-country" class="w-full bg-neutral-50 dark:bg-zinc-950 border border-neutral-200 dark:border-zinc-800 rounded-xl py-2 px-3 text-xs focus:outline-none focus:border-primary transition">
+            <option value="us">United States (US)</option>
+            <option value="gb">United Kingdom (GB)</option>
+            <option value="ca">Canada (CA)</option>
+            <option value="in">India (IN)</option>
+            <option value="de">Germany (DE)</option>
+          </select>
+        </div>
+
+        <!-- Language selection -->
+        <div class="space-y-1">
+          <label for="filter-language" class="font-sans text-[10px] font-bold text-neutral-400 dark:text-zinc-500 uppercase">Language</label>
+          <select id="filter-language" class="w-full bg-neutral-50 dark:bg-zinc-950 border border-neutral-200 dark:border-zinc-800 rounded-xl py-2 px-3 text-xs focus:outline-none focus:border-primary transition">
+            <option value="en">English (EN)</option>
+            <option value="es">Spanish (ES)</option>
+            <option value="fr">French (FR)</option>
+            <option value="de">German (DE)</option>
+          </select>
+        </div>
+
+        <!-- Date Range option -->
+        <div class="space-y-1">
+          <label for="filter-date" class="font-sans text-[10px] font-bold text-neutral-400 dark:text-zinc-500 uppercase">Date Range</label>
+          <select id="filter-date" class="w-full bg-neutral-50 dark:bg-zinc-950 border border-neutral-200 dark:border-zinc-800 rounded-xl py-2 px-3 text-xs focus:outline-none focus:border-primary transition">
+            <option value="all">All Dates</option>
+            <option value="24h">Past 24 Hours</option>
+            <option value="week">Past Week</option>
+            <option value="month">Past Month</option>
+          </select>
+        </div>
+
+        <!-- Sorting Option -->
+        <div class="space-y-1">
+          <label for="filter-sort" class="font-sans text-[10px] font-bold text-neutral-400 dark:text-zinc-500 uppercase">Sort Order</label>
+          <select id="filter-sort" class="w-full bg-neutral-50 dark:bg-zinc-950 border border-neutral-200 dark:border-zinc-800 rounded-xl py-2 px-3 text-xs focus:outline-none focus:border-primary transition">
+            <option value="publishedAt">Newest Stories</option>
+            <option value="relevancy">Keyword Relevance</option>
+            <option value="popularity">Popularity Index</option>
+          </select>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Active Shortcuts/Keywords grid -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-2 select-none">
+      <div class="flex items-center space-x-2">
+        <span class="text-[10px] font-bold text-neutral-400 dark:text-zinc-500 uppercase">Recent Searches:</span>
+        <div id="recent-search-chips" class="flex flex-wrap gap-1.5">
+          <!-- Populated dynamically -->
+          <span class="text-xs text-neutral-400 dark:text-zinc-500 italic">No recent searches</span>
+        </div>
+      </div>
+      <div class="flex items-center space-x-2">
+        <span class="text-[10px] font-bold text-neutral-400 dark:text-zinc-500 uppercase">Trending Tags:</span>
+        <div id="trending-tag-chips" class="flex flex-wrap gap-1.5">
+          <button class="bg-neutral-100 hover:bg-neutral-200 dark:bg-zinc-800 text-neutral-700 dark:text-zinc-300 text-xs px-2.5 py-1 rounded-full border border-neutral-200/50 dark:border-zinc-700/50 transition" onclick="document.getElementById('search-input').value = 'Quantum Silicon'; document.getElementById('search-submit-btn').click();">#QuantumSilicon</button>
+          <button class="bg-neutral-100 hover:bg-neutral-200 dark:bg-zinc-800 text-neutral-700 dark:text-zinc-300 text-xs px-2.5 py-1 rounded-full border border-neutral-200/50 dark:border-zinc-700/50 transition" onclick="document.getElementById('search-input').value = 'Green Capital'; document.getElementById('search-submit-btn').click();">#GreenCapital</button>
+          <button class="bg-neutral-100 hover:bg-neutral-200 dark:bg-zinc-800 text-neutral-700 dark:text-zinc-300 text-xs px-2.5 py-1 rounded-full border border-neutral-200/50 dark:border-zinc-700/50 transition" onclick="document.getElementById('search-input').value = 'Exoplanet'; document.getElementById('search-submit-btn').click();">#Exoplanet</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results Panel -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between border-b border-neutral-100 dark:border-zinc-800 pb-3">
+        <span class="font-sans font-bold text-xs uppercase tracking-wider text-neutral-500 dark:text-zinc-400" id="results-count-label">Search Results (0)</span>
+        <div class="flex items-center space-x-2" id="results-source-indicator">
+          <!-- Live/Mock badge loaded here -->
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="search-results-grid">
+        <!-- Results or skeletons populate here -->
+        <div class="col-span-full flex flex-col items-center justify-center py-20 text-center select-none">
+          <div class="p-4 bg-neutral-100 dark:bg-zinc-900 rounded-full text-neutral-400 mb-4">
+            <i data-lucide="search" class="w-8 h-8"></i>
+          </div>
+          <p class="font-serif text-lg font-bold text-neutral-800 dark:text-zinc-200">Start exploring headlines</p>
+          <p class="font-sans text-xs text-neutral-500 dark:text-zinc-400 max-w-sm mt-1">Type keywords in the bar above and filter with advanced params to query the news index.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Elegant Footer -->
+  <footer class="bg-white dark:bg-zinc-950 border-t border-neutral-200/50 dark:border-zinc-900 py-12 px-4 sm:px-8 mt-12 text-neutral-600 dark:text-zinc-400 select-none">
+    <div class="container-widescreen grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="space-y-4">
+        <a href="/news-website/index.html" class="flex items-center space-x-2">
+          <span class="font-serif text-2xl font-black text-neutral-900 dark:text-white uppercase">Newsroom</span>
+          <span class="w-2 h-2 rounded-full bg-primary"></span>
+        </a>
+        <p class="font-sans text-xs leading-relaxed max-w-xs text-neutral-500 dark:text-zinc-500">
+          Newsroom is a premium journal capturing the modern currents of finance, technology, design, and culture with precision and aesthetic dedication.
+        </p>
+      </div>
+      <div>
+        <h4 class="font-sans font-bold text-xs uppercase tracking-wider text-neutral-900 dark:text-white mb-4">Categories</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="/news-website/categories.html?category=technology" class="hover:text-primary transition">Technology</a></li>
+          <li><a href="/news-website/categories.html?category=business" class="hover:text-primary transition">Business & Finance</a></li>
+          <li><a href="/news-website/categories.html?category=sports" class="hover:text-primary transition">Sports Athletics</a></li>
+          <li><a href="/news-website/categories.html?category=entertainment" class="hover:text-primary transition">Arts & Entertainment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-sans font-bold text-xs uppercase tracking-wider text-neutral-900 dark:text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="/news-website/about.html" class="hover:text-primary transition">About the Journal</a></li>
+          <li><a href="/news-website/contact.html" class="hover:text-primary transition">Contact Editorial</a></li>
+          <li><a href="/news-website/bookmarks.html" class="hover:text-primary transition">My Saved Bookmarks</a></li>
+          <li><a href="/news-website/privacy.html" class="hover:text-primary transition">Privacy Regulations</a></li>
+        </ul>
+      </div>
+      <div class="space-y-4">
+        <h4 class="font-sans font-bold text-xs uppercase tracking-wider text-neutral-900 dark:text-white mb-4">Connect Socials</h4>
+        <div class="flex items-center space-x-3">
+          <a href="#" class="p-2 bg-neutral-100 dark:bg-zinc-900 rounded-full hover:bg-primary hover:text-white transition" aria-label="Facebook"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+          <a href="#" class="p-2 bg-neutral-100 dark:bg-zinc-900 rounded-full hover:bg-primary hover:text-white transition" aria-label="Twitter"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+          <a href="#" class="p-2 bg-neutral-100 dark:bg-zinc-900 rounded-full hover:bg-primary hover:text-white transition" aria-label="Instagram"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container-widescreen border-t border-neutral-100 dark:border-zinc-900 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-neutral-400 dark:text-zinc-600">
+      <p>&copy; 2026 Newsroom Journal Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Search Logic Script -->
+  <script type="module" src="/news-website/js/search.js"></script>
+</body>
+</html>

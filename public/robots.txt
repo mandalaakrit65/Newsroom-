@@ -1,0 +1,22 @@
+# robots.txt for Newsroom Magazine - Google Search Console Compliant (2026)
+User-agent: *
+Allow: /
+Allow: /news-website/
+Allow: /news-website/index.html
+Allow: /news-website/article.html
+Allow: /news-website/categories.html
+Allow: /news-website/about.html
+Allow: /news-website/privacy.html
+Allow: /news-website/contact.html
+Allow: /news-website/search.html
+Allow: /news-website/bookmarks.html
+
+# Block analytical query parameters that lead to duplication
+Disallow: /*?*sort=
+Disallow: /*?*q=
+Disallow: /*?*endpoint=
+Disallow: /*?*theme=
+
+# Host and Sitemap
+Host: https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app
+Sitemap: https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/sitemap.xml

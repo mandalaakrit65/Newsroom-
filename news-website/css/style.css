@@ -1,0 +1,207 @@
+/* style.css - Premium Editorial News Stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  
+  --color-primary: #56C25D;
+  --color-primary-dark: #43a449;
+  --color-bg-light: #F8F8F8;
+  --color-bg-dark: #121212;
+  --color-card-light: #FFFFFF;
+  --color-card-dark: #1C1C1E;
+}
+
+/* Custom CSS variables for standard fallback references */
+:root {
+  --primary-green: #56C25D;
+  --bg-color: #F8F8F8;
+  --card-bg: #FFFFFF;
+  --text-main: #111111;
+  --text-secondary: #666666;
+  --border-color: #EAEAEA;
+}
+
+.dark {
+  --primary-green: #56C25D;
+  --bg-color: #121212;
+  --card-bg: #1C1C1E;
+  --text-main: #F5F5F7;
+  --text-secondary: #A1A1AA;
+  --border-color: #27272A;
+}
+
+/* Base resets & custom variables integration */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+  overflow-x: hidden;
+}
+
+/* Typography styles */
+h1, h2, h3, h4, .font-serif-heading {
+  font-family: var(--font-serif);
+}
+
+/* Glassmorphism Header Effects */
+.glass-header {
+  background-color: rgba(248, 248, 248, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(234, 234, 234, 0.6);
+}
+
+.dark .glass-header {
+  background-color: rgba(18, 18, 18, 0.85);
+  border-bottom: 1px solid rgba(39, 39, 42, 0.6);
+}
+
+/* Side Menu Overlay Blur */
+.drawer-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Premium Card Hover Lift Effects */
+.card-hover-lift {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.08);
+}
+
+.dark .card-hover-lift:hover {
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.4);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #EAEAEA;
+  border-radius: 99px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #333333;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #56C25D;
+}
+
+/* Shimmer animations */
+.shimmer-bg {
+  position: relative;
+  overflow: hidden;
+  background-color: #F3F3F3;
+}
+
+.dark .shimmer-bg {
+  background-color: #27272A;
+}
+
+.shimmer-bg::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  transform: translateX(-100%);
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.3) 20%,
+    rgba(255, 255, 255, 0.5) 60%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: shimmer 1.8s infinite;
+  content: '';
+}
+
+.dark .shimmer-bg::after {
+  background-image: linear-gradient(
+    90deg,
+    rgba(24, 24, 27, 0) 0%,
+    rgba(24, 24, 27, 0.3) 20%,
+    rgba(24, 24, 27, 0.5) 60%,
+    rgba(24, 24, 27, 0) 100%
+  );
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Category Chip styling */
+.category-chip {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  white-space: nowrap;
+}
+
+.category-chip.active {
+  background-color: #56C25D;
+  color: #FFFFFF;
+  border-color: #56C25D;
+}
+
+/* Scrollable container hides bar but keeps function */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Back to Top button styling */
+.back-to-top {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 50;
+  transform: translateY(100px);
+  opacity: 0;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.back-to-top.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Reading Progress Bar */
+.reading-progress-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  z-index: 99;
+  background-color: transparent;
+}
+
+.reading-progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #56C25D;
+  transition: width 0.1s ease;
+}

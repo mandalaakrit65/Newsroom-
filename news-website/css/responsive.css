@@ -1,0 +1,58 @@
+/* responsive.css - Custom viewport optimization queries */
+
+/* Extra Large Screens: Maintain clean, structured boundaries */
+@media (min-width: 1400px) {
+  .container-widescreen {
+    max-width: 1360px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Medium & Small Devices: Adjust font scale and paddings */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  /* Scale serif headings nicely for small displays */
+  h1, .hero-title {
+    font-size: 1.875rem !important; /* text-3xl equivalent */
+    line-height: 1.25 !important;
+  }
+
+  h2 {
+    font-size: 1.5rem !important; /* text-2xl */
+  }
+
+  /* Make sure horizontal category pill lists can be swiped smoothly */
+  .pills-scroll-container {
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+  
+  .pills-scroll-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Ensure touch targets conform to the mobile rule (44px min) */
+  .mobile-touch-target {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Very Small Screen adjustments (e.g. 360px and down) */
+@media (max-width: 380px) {
+  .logo-text {
+    font-size: 1.25rem !important;
+  }
+
+  .header-actions-panel {
+    gap: 0.5rem !important;
+  }
+}

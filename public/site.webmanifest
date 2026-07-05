@@ -1,0 +1,22 @@
+{
+  "name": "Newsroom Premium Magazine",
+  "short_name": "Newsroom",
+  "description": "Discover breaking global headlines and curated premium analytical stories on business, technology, sports, entertainment, and science.",
+  "icons": [
+    {
+      "src": "/android-chrome-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#115e59",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/news-website/index.html",
+  "scope": "/news-website/"
+}

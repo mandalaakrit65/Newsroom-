@@ -1,0 +1,6 @@
+{
+  "name": "Premium News Magazine",
+  "description": "A high-performance premium magazine-style news website featuring customizable themes, categories, bookmarks, advanced search filters, infinite scroll, and server-side NewsAPI integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

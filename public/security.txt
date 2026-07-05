@@ -1,0 +1,7 @@
+# security.txt - Security Vulnerability Disclosure Policy
+Contact: mailto:security-incident@newsroom-magazine.com
+Expires: 2027-07-05T12:00:00.000Z
+Preferred-Languages: en
+Policy: https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/news-website/privacy.html
+Encryption: https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/security-key.asc
+Acknowledgments: https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/security-acknowledgments.html

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline (No Connection) — Newsroom Premium Magazine</title>
+  
+  <!-- SEO & Favicon Metadata -->
+  <meta name="description" content="You are currently offline. Browse your saved bookmarks or reload once internet connectivity is restored.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://ais-pre-graf2shyaanz6d553coh4d-40408558373.asia-southeast1.run.app/offline.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="/news-website/css/style.css">
+  <link rel="stylesheet" href="/news-website/css/responsive.css">
+  
+  <script>
+    // Keep theme synchronicity
+    if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  </script>
+</head>
+<body class="bg-bg-light dark:bg-bg-dark text-neutral-900 dark:text-zinc-50 min-h-screen flex flex-col justify-between">
+  
+  <!-- Skip to content link -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary text-white px-4 py-2 rounded-xl z-[100]">
+    Skip to main content
+  </a>
+
+  <!-- Simple Clean Header -->
+  <header class="py-5 px-6 border-b border-neutral-200/50 dark:border-zinc-800/50 flex items-center justify-between">
+    <a href="/news-website/index.html" class="flex items-center space-x-2 select-none">
+      <span class="font-serif text-2xl font-black tracking-tighter text-neutral-900 dark:text-white uppercase">Newsroom</span>
+      <span class="w-2 h-2 rounded-full bg-primary mb-1"></span>
+    </a>
+    <span class="text-[10px] bg-red-500/10 text-red-500 font-bold tracking-widest uppercase px-3 py-1 rounded-full border border-red-500/20">
+      Offline Mode
+    </span>
+  </header>
+
+  <!-- Main Offline Fallback Content -->
+  <main id="main-content" class="flex-1 flex flex-col items-center justify-center p-8 text-center max-w-xl mx-auto space-y-6">
+    <div class="space-y-3">
+      <div class="inline-flex p-4 bg-primary/10 text-primary rounded-full border border-primary/20 animate-bounce-slow">
+        <i data-lucide="wifi-off" class="w-10 h-10"></i>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-serif font-extrabold tracking-tight text-neutral-900 dark:text-white">
+        No Internet Connection Detected
+      </h1>
+      <p class="text-sm text-neutral-500 dark:text-zinc-400 leading-relaxed">
+        It appears your device is disconnected from the global telemetry networks. You can still read any articles you have previously bookmarked offline!
+      </p>
+    </div>
+
+    <!-- Bookmarks Shortcut -->
+    <div class="w-full bg-white dark:bg-zinc-900 border border-neutral-200/50 dark:border-zinc-800/60 p-5 rounded-3xl shadow-sm text-left space-y-3">
+      <div class="flex items-center justify-between">
+        <span class="font-sans font-extrabold text-[10px] uppercase tracking-widest text-neutral-400 dark:text-zinc-500">Your Offline Vault</span>
+        <a href="/news-website/bookmarks.html" class="text-xs text-primary font-bold hover:underline">View Bookmarks &rarr;</a>
+      </div>
+      <p class="text-xs text-neutral-500 dark:text-zinc-400">
+        Articles saved to your reading list are stored securely in local browser databases, ensuring complete accessibility without cell coverage or Wi-Fi.
+      </p>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="flex flex-col sm:flex-row gap-3 w-full justify-center">
+      <button onclick="window.location.reload()" class="px-6 py-3 bg-primary text-white text-xs font-bold tracking-wider uppercase rounded-2xl shadow-sm hover:opacity-90 transition">
+        Check for signal &olarr;
+      </button>
+      <a href="/news-website/bookmarks.html" class="px-6 py-3 bg-neutral-200 hover:bg-neutral-300 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-neutral-800 dark:text-zinc-200 text-xs font-bold tracking-wider uppercase rounded-2xl transition">
+        Go to Bookmarks Page
+      </a>
+    </div>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="py-6 border-t border-neutral-200/50 dark:border-zinc-800/50 px-8 text-center text-[11px] text-neutral-400 dark:text-zinc-600">
+    <p>&copy; 2026 Newsroom Journal Inc. All rights reserved.</p>
+  </footer>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    if (window.lucide) window.lucide.createIcons();
+  </script>
+</body>
+</html>

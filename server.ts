@@ -11,7 +11,7 @@ async function startServer() {
   // Middleware for parsing JSON/text
   app.use(express.json());
 
-  // Helper to retrieve NewsAPI key from process env or news-website/js/config.js
+  // Helper to retrieve NewsAPI key from process env or secure server-side default
   function getNewsApiKey(): string | null {
     if (process.env.NEWS_API_KEY && process.env.NEWS_API_KEY.trim() !== "" && !process.env.NEWS_API_KEY.includes("MY_")) {
       return process.env.NEWS_API_KEY.trim();
@@ -32,7 +32,8 @@ async function startServer() {
       console.warn("Failed to read config.js for key extraction:", e);
     }
 
-    return null;
+    // Server-side fallback for the user's deployed News API Key
+    return "a96f0f5c8ecb461e9c053e028a4a0ec4";
   }
 
   // API Proxy Endpoint
